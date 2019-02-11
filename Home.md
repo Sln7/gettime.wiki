@@ -1,13 +1,13 @@
 Capturas de tela do sistema
 Login
-![](https://imgur.com/TKVqPOQ)
+![](https://i.imgur.com/TKVqPOQ.png)
 Selecionando estabelecimento
-![](https://imgur.com/yxvcUsT)
+![](https://i.imgur.com/yxvcUsT.png)
 Formulário 
-![](https://imgur.com/NxXru3G)
+![](https://i.imgur.com/NxXru3G.png)
 Caso seja encontrada alguma mesa
-![](https://imgur.com/WJ35TWi)
+![](https://imgur.com/WJ35TWi.png)
 Caso tenha que aguardar
-![](https://imgur.com/23lN2DP)
+![](https://i.imgur.com/23lN2DP.png)
 Caso seja cancelado
-![](https://imgur.com/QdBKSuK)
+![](https://i.imgur.com/QdBKSuK.png)
